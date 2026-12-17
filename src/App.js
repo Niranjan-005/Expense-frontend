@@ -1,24 +1,48 @@
-import logo from './logo.svg';
+import {React,useState} from 'react';
 import './App.css';
+import Percentage from './Percentage';
+import OrderTracking from './OrderTracking';
+import MongoData from './MongoData';
+import Register from './Register';
+import Signup from './Signup'
+import DataSharing from './DataSharing';
+import AddProduct from './AddProduct';
+import ShowProduct from './ShowProduct';
+
 
 function App() {
+
+const[page,setPage] = useState("")
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+   <>
+  <div className='buttons'>
+  <button onClick={() => setPage("data")}>Admin</button>
+  <button onClick={() => setPage("show")}>Dashboard</button>
+  </div>
+  {page === "data" && <DataSharing/>}
+  {page === "show" && <ShowProduct />}
+
+   {/* <Percentage/> */}
+
+   {/* <OrderTracking/> */}
+
+   {/* <MongoData/> */}
+
+   {/* <Register/> */}
+
+   {/* <DataSharing/> */}
+
+   {/* <Percentage/> */}
+
+
+   {/* <AddProduct/> */}
+
+   {/* <ShowProduct/> */}
+
+   {/* <Signup/> */}
+   
+   </>
   );
 }
 

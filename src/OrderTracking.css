@@ -1,0 +1,73 @@
+.Header{
+    background-color: #0b255c;
+    color: white;
+    padding: 10px;
+}
+
+.Container{
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+input{
+    width: 40%;
+    height: 30px;
+    border-radius: 5px;
+    border: 1px solid #514d4d;
+    padding: 5px;
+    margin-bottom: 10px;
+}
+
+.Product{
+    box-shadow: #5c7dc551 0px 0px 5px;
+    padding: 30px;
+    margin-bottom: 25px;
+    width: 90%;
+    border-radius: 15px;
+    /* display: flex;
+    flex-direction: row; */
+    gap:30px;
+}
+
+.OrderID{
+    display: flex;
+    background-color: #0041cc38;
+    color: #0041cc;
+    padding: 5px;
+    width:45%;
+    border-radius: 5px;
+    margin-bottom: -30px;
+    margin-top: -5px;
+    
+}
+.OrderDetails{
+    box-shadow: #5c7dc551 0px 0px 5px;
+    padding: 10px;
+    padding-left: 30px;
+    padding-bottom: 30px;
+    margin-bottom: 10px;
+    width: 79vh;
+    border-radius: 15px;
+}
+.ShipmentInfo{
+    box-shadow: #5c7dc551 0px 0px 5px;
+    padding: 10px;
+    padding-left: 30px;
+    padding-bottom: 30px;
+    margin-bottom: 10px;
+    width: 79vh;
+    border-radius: 15px;
+}
+.Status{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 22px;
+}
+.Price{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+}
