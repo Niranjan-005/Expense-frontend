@@ -1,4 +1,4 @@
-import {React,useEffect,useState} from "react";
+import {useEffect,useState} from "react";
 // import './Percentage.css'
 import Chip from '@mui/material/Chip';
 import axios from 'axios';

@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import axios from 'axios';
-import './DataSharing.css'
+// import './DataSharing.css'
 
 const DataSharing = () => {
     const [storage, setstorage] = useState({
